@@ -23,6 +23,7 @@ def analyze_expenses(expenses):
          
     print(f'Total Expense: Rs. {total:.2f} | Category: {category}') 
     return total, category 
+    
  
 if __name__ == '__main__': 
-    analyze_expenses([450.0, 1200.0, 850.0]) 
+    analyze_expenses([-150.0]) 
